@@ -1,0 +1,26 @@
+{
+  "_note": "Editable thesaurus. When every word of a trigger is in the query, the terms are searched too, with a lower weight.",
+  "concepts": [
+    {"name": "keeps drinks hot or cold", "triggers": ["hot coffee", "keep coffee", "keep hot", "keep cold", "thermos", "hot tea"], "terms": ["insulated", "vacuum", "flask", "mug"]},
+    {"name": "keeps food warm", "triggers": ["hot soup", "warm lunch", "hot lunch"], "terms": ["insulated", "food", "jar"]},
+    {"name": "running", "triggers": ["runner", "jogging", "jogger", "marathon"], "terms": ["running"]},
+    {"name": "running shoes", "triggers": ["sneaker", "trainers"], "terms": ["running", "shoes"]},
+    {"name": "warm clothing", "triggers": ["warm coat", "warm hat", "warm clothes", "winter coat", "winter jacket", "cold weather"], "terms": ["winter", "insulated", "wool"]},
+    {"name": "hat", "triggers": ["hat", "cap"], "terms": ["beanie", "hat"]},
+    {"name": "coat", "triggers": ["coat", "parka", "anorak"], "terms": ["jacket"]},
+    {"name": "rain protection", "triggers": ["rain", "rainproof", "wet weather", "downpour"], "terms": ["waterproof", "rain"]},
+    {"name": "shoes", "triggers": ["footwear", "shoe"], "terms": ["footwear", "shoes", "boots"]},
+    {"name": "children", "triggers": ["kid", "child", "toddler", "son", "daughter"], "terms": ["children", "kids"]},
+    {"name": "back comfort at a desk", "triggers": ["back pain", "backache", "sore back", "posture"], "terms": ["ergonomic", "lumbar", "cushion", "desk"]},
+    {"name": "sleep on the go", "triggers": ["sleep plane", "sleep flight", "sleep train"], "terms": ["travel", "sleep", "mask", "earplugs"]},
+    {"name": "noise", "triggers": ["snoring", "noise", "noisy"], "terms": ["earplugs", "quiet", "noise"]},
+    {"name": "outdoor cooking", "triggers": ["camp cooking", "cook outdoors", "cook outside"], "terms": ["camping", "stove", "cook", "cooking"]},
+    {"name": "hiking", "triggers": ["trekking", "hike", "hillwalking"], "terms": ["hiking"]},
+    {"name": "muscle recovery", "triggers": ["sore muscle", "sore leg", "massage"], "terms": ["recovery", "muscles", "roller"]},
+    {"name": "hand luggage", "triggers": ["cabin luggage", "hand luggage", "suitcase", "carry on"], "terms": ["travel", "duffel", "carry", "luggage"]},
+    {"name": "torch", "triggers": ["torch", "flashlight"], "terms": ["headlamp", "lantern", "lumen"]},
+    {"name": "bed linen", "triggers": ["sheet", "bedding", "bedsheet"], "terms": ["duvet", "linen", "bedding"]},
+    {"name": "strength training", "triggers": ["gym", "workout", "weights", "exercise"], "terms": ["fitness", "strength", "training"]},
+    {"name": "less waste", "triggers": ["eco", "zero waste", "sustainable"], "terms": ["reusable", "recycled"]}
+  ]
+}

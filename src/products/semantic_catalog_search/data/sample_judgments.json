@@ -1,0 +1,29 @@
+{
+  "_note": "Synthetic labels by the project author for the sample catalog. 2 = right product, 1 = acceptable. 'tuned' queries were in mind when concepts.json was written. 'held_out' queries were written before the first run and not used to change the engine or the thesaurus, but the same author wrote both.",
+  "queries": [
+    {"query": "keep coffee hot", "split": "tuned", "relevant": {"P01": 2, "P02": 2, "P47": 1}},
+    {"query": "waterproof jacket under $100", "split": "tuned", "relevant": {"P15": 2}},
+    {"query": "insulatd mug", "split": "tuned", "relevant": {"P02": 2, "P01": 1}},
+    {"query": "gift for a runner", "split": "tuned", "relevant": {"P12": 2, "P22": 2, "P23": 2, "P27": 1, "P06": 1}},
+    {"query": "sleep on a plane", "split": "tuned", "relevant": {"P53": 2, "P54": 2, "P39": 1}},
+    {"query": "vegan winter jacket not down", "split": "tuned", "relevant": {"P17": 2}},
+    {"query": "office chair for back pain", "split": "tuned", "relevant": {"P55": 2, "P59": 2, "P56": 1}},
+    {"query": "kids rain footwear", "split": "tuned", "relevant": {"P26": 2}},
+    {"query": "warm hat", "split": "tuned", "relevant": {"P20": 2}},
+    {"query": "black running gear", "split": "tuned", "relevant": {"P12": 2, "P27": 1}},
+    {"query": "cabin luggage", "split": "tuned", "relevant": {"P11": 2}},
+    {"query": "sore muscles", "split": "tuned", "relevant": {"P62": 2, "P27": 1}},
+    {"query": "bag for my laptop", "split": "held_out", "relevant": {"P07": 2, "P10": 2}},
+    {"query": "backpak", "split": "held_out", "relevant": {"P07": 2, "P13": 2, "P06": 1}},
+    {"query": "read in bed without waking my partner", "split": "held_out", "relevant": {"P39": 2}},
+    {"query": "sneakers for muddy trails", "split": "held_out", "relevant": {"P22": 2, "P24": 1}},
+    {"query": "frying pan without chemicals", "split": "held_out", "relevant": {"P42": 2, "P41": 1}},
+    {"query": "home gym", "split": "held_out", "relevant": {"P64": 2, "P63": 2, "P61": 1}},
+    {"query": "eco alternative to plastic wrap", "split": "held_out", "relevant": {"P48": 2}},
+    {"query": "neck hurts from looking down at my laptop", "split": "held_out", "relevant": {"P57": 2, "P56": 1}},
+    {"query": "sheets for hot summer nights", "split": "held_out", "relevant": {"P49": 2, "P51": 1}},
+    {"query": "light for camping under 40", "split": "held_out", "relevant": {"P36": 2}},
+    {"query": "grey wool", "split": "held_out", "relevant": {"P18": 2, "P25": 2}},
+    {"query": "dinner knife for a chef 4.5 stars", "split": "held_out", "relevant": {"P40": 2}}
+  ]
+}

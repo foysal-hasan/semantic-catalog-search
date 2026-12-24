@@ -1,0 +1,65 @@
+id,title,description,category,brand,color,price,rating,stock,tags
+P01,Steel Vacuum Flask 1L,Double wall stainless steel flask. Coffee stays hot for a day of hiking.,Drinkware,Kestrel,silver,38,4.7,24,"insulated,leakproof"
+P02,Insulated Travel Mug,Vacuum insulated mug with a flip lid that fits a car cup holder.,Drinkware,Kestrel,black,24,4.5,60,"insulated,commute"
+P03,Glass Water Bottle,Borosilicate glass bottle with a silicone sleeve.,Drinkware,Morrow,green,19,4.1,33,dishwasher safe
+P04,Kids Straw Bottle,Lightweight plastic bottle with a spill proof straw.,Drinkware,Pipkin,blue,14,4.4,80,"children,school"
+P05,Stoneware Mug,Hand glazed mug for tea and coffee.,Drinkware,Morrow,white,12,4.6,110,"dishwasher safe,microwave safe"
+P06,Hydration Bladder 2L,Reservoir with a drinking hose for backpacks.,Drinkware,Ridgeline,blue,29,3.9,15,"running,hiking"
+P07,Commuter Backpack 20L,Water resistant backpack with a padded laptop sleeve and hidden pocket.,Bags,Harbour,black,79,4.6,41,"work,laptop"
+P08,Roll Top Dry Bag 30L,Fully waterproof welded bag for kayaking.,Bags,Ridgeline,orange,45,4.8,22,"waterproof,boating"
+P09,Canvas Tote,Heavy cotton canvas tote with an inner pocket.,Bags,Morrow,beige,22,4.3,75,"shopping,cotton"
+P10,Leather Messenger Bag,Full grain leather bag for documents and a 13 inch laptop.,Bags,Harbour,brown,149,4.4,9,"work,laptop,leather"
+P11,Weekender Duffel 40L,Carry on size duffel with a shoe compartment.,Bags,Harbour,navy,95,4.5,18,"travel,cabin luggage"
+P12,Running Belt,"Slim stretch belt for keys, gels and a phone.",Bags,Stride,black,21,4.0,50,running
+P13,Kids School Backpack,Small light backpack with reflective strips and a name label.,Bags,Pipkin,red,34,4.5,37,"children,school"
+P14,Storm Shell Jacket,Three layer waterproof jacket with taped seams and a storm hood.,Outerwear,Ridgeline,yellow,189,4.7,14,"waterproof,hiking"
+P15,Packable Rain Jacket,Light waterproof jacket that folds into its own pocket.,Outerwear,Ridgeline,blue,85,4.3,46,"waterproof,travel"
+P16,Down Puffer Jacket,Goose down jacket for freezing days.,Outerwear,Northfell,black,169,4.8,20,"insulated,winter"
+P17,Synthetic Puffer Vest,"Recycled polyester fill, no animal products.",Outerwear,Northfell,green,75,4.2,28,"insulated,vegan"
+P18,Merino Base Layer,Soft merino wool top that manages odour.,Outerwear,Northfell,grey,68,4.6,35,"wool,winter,hiking"
+P19,Fleece Pullover,Midweight recycled fleece with a half zip.,Outerwear,Northfell,navy,55,4.4,52,winter
+P20,Wool Beanie,Ribbed lambswool hat.,Outerwear,Northfell,red,25,4.5,64,"wool,winter"
+P21,Touchscreen Gloves,Knitted gloves with conductive fingertips.,Outerwear,Northfell,black,18,3.8,70,"winter,phone"
+P22,Trail Running Shoes,Grippy lugs and a cushioned midsole for muddy paths.,Footwear,Stride,orange,125,4.6,26,"running,trail"
+P23,Road Running Shoes,Breathable mesh shoes with soft foam for long miles.,Footwear,Stride,white,115,4.4,31,running
+P24,Waterproof Hiking Boots,"Ankle support, membrane lining and a sturdy sole.",Footwear,Ridgeline,brown,159,4.7,17,"waterproof,hiking"
+P25,Wool House Slippers,Felted slippers with a suede sole.,Footwear,Morrow,grey,42,4.5,40,"wool,home"
+P26,Kids Rain Boots,Rubber boots with easy pull handles for puddles.,Footwear,Pipkin,yellow,28,4.8,44,"children,waterproof"
+P27,Recovery Sandals,Thick soft slides for tired feet after training.,Footwear,Stride,black,39,4.2,55,running
+P28,Two Person Tent,Freestanding tent that pitches in five minutes.,Camping,Ridgeline,green,210,4.6,11,hiking
+P29,Family Tent,Room for six with a standing height porch.,Camping,Ridgeline,blue,389,4.3,5,children
+P30,Down Sleeping Bag,"Warm to minus eight degrees, packs to football size.",Camping,Northfell,navy,229,4.8,8,"winter,insulated"
+P31,Summer Sleeping Bag,Light bag for warm nights and hostels.,Camping,Northfell,red,59,4.1,25,travel
+P32,Inflatable Sleeping Pad,Quiet air mattress for side sleepers.,Camping,Ridgeline,grey,89,4.4,19,hiking
+P33,Compact Gas Stove,Folding burner that boils a litre in four minutes.,Camping,Kestrel,silver,45,4.7,30,"hiking,cooking"
+P34,Camp Cook Set,Nesting aluminium pots and two bowls.,Camping,Kestrel,grey,52,4.3,21,"cooking,hiking"
+P35,Rechargeable Headlamp,400 lumen lamp with a red night mode and USB charging.,Lighting,Arc,black,44,4.6,38,"hiking,running,usb"
+P36,Camping Lantern,"Warm light lantern, dims low for the tent.",Lighting,Arc,green,36,4.4,27,usb
+P37,LED Desk Lamp,"Adjustable arm, five brightness levels and no flicker.",Lighting,Arc,white,59,4.5,33,"office,study"
+P38,Bedside Night Light,Soft amber glow with a motion sensor for hallways.,Lighting,Arc,white,17,4.6,90,"children,home"
+P39,Reading Clip Light,Clips to a book so your partner can sleep.,Lighting,Arc,black,16,4.2,66,"travel,usb"
+P40,Chef Knife 20cm,Forged steel knife with a full tang.,Kitchen,Kestrel,black,69,4.8,29,cooking
+P41,Cast Iron Skillet,"Pre seasoned pan for searing, works on induction.",Kitchen,Kestrel,black,48,4.7,23,"cooking,oven safe"
+P42,Nonstick Frying Pan,Ceramic coated pan made without PFAS.,Kitchen,Kestrel,green,39,4.0,42,cooking
+P43,Bamboo Chopping Board,End grain board with a juice groove.,Kitchen,Morrow,beige,31,4.4,36,cooking
+P44,Pour Over Coffee Set,"Glass dripper, carafe and filters for slow mornings.",Kitchen,Morrow,white,46,4.5,16,coffee
+P45,Burr Coffee Grinder,Hand grinder with 18 settings.,Kitchen,Kestrel,silver,64,4.6,0,"coffee,travel"
+P46,Lunch Box With Dividers,"Three compartments, leakproof lid.",Kitchen,Pipkin,blue,20,4.3,85,"children,school,work"
+P47,Insulated Food Jar,Keeps soup warm until noon.,Kitchen,Kestrel,red,27,4.4,39,"insulated,work"
+P48,Beeswax Food Wraps,Reusable cotton wraps that replace cling film.,Kitchen,Morrow,yellow,18,4.1,48,"reusable,cotton"
+P49,Linen Duvet Cover,Washed linen that stays cool in summer.,Bedding,Morrow,white,139,4.6,13,linen
+P50,Weighted Blanket 7kg,Even glass bead filling and a calming hug.,Bedding,Morrow,grey,99,4.3,17,sleep
+P51,Cooling Pillow,Ventilated memory foam with a breathable cover.,Bedding,Morrow,white,49,4.0,32,sleep
+P52,Wool Throw,Woven lambswool blanket for the sofa.,Bedding,Morrow,green,79,4.7,20,"wool,home"
+P53,Silk Eye Mask,Blocks light on planes and bright mornings.,Bedding,Morrow,navy,23,4.5,58,"travel,sleep"
+P54,Foam Earplugs Set,"Soft plugs, 32 decibel reduction, with a case.",Bedding,Morrow,orange,9,4.2,140,"travel,sleep"
+P55,Ergonomic Office Chair,Mesh back with adjustable lumbar support.,Office,Deskwell,black,259,4.4,10,work
+P56,Standing Desk Converter,Raises a screen and keyboard above any table.,Office,Deskwell,black,179,4.3,7,work
+P57,Laptop Stand,"Folding aluminium stand, lifts the screen to eye level.",Office,Deskwell,silver,42,4.6,45,"work,laptop,travel"
+P58,Quiet Wireless Keyboard,Low noise keys and two device pairing.,Office,Deskwell,white,65,4.2,24,work
+P59,Seat Cushion,Memory foam cushion that eases pressure on the tailbone.,Office,Deskwell,grey,35,4.1,57,work
+P60,Dotted Notebook,160 pages of thick paper that lies flat.,Office,Deskwell,red,15,4.7,120,study
+P61,Yoga Mat,"Non-slip natural rubber mat, 5 mm thick.",Fitness,Stride,green,58,4.6,34,yoga
+P62,Foam Roller,Textured roller for sore muscles.,Fitness,Stride,blue,26,4.4,49,recovery
+P63,Resistance Band Set,Five latex bands for strength training at home.,Fitness,Stride,yellow,22,4.3,77,home
+P64,Adjustable Dumbbell,From 2 to 20 kg with one dial.,Fitness,Stride,black,149,4.5,6,"strength,home"
