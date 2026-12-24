@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semantic catalog search</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="search.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Semantic catalog search</strong>
+  <nav aria-label="Main"><a href="#search">Search</a><a href="#quality">Quality</a><a href="#catalog">Catalog</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main id="search-view" class="page" hidden>
+  <h1>Search your catalog</h1>
+  <form id="form" role="search">
+    <div class="field"><input id="q" type="search" maxlength="200" required autocomplete="off" aria-label="What are you looking for?" placeholder="rain jacket under $100, not black"><button class="main">Search</button></div>
+    <label class="check"><input id="ai" type="checkbox"> Let Claude read the search first (sends the search and your lists of colours, brands and categories to Claude)</label>
+  </form>
+  <div id="about"></div>
+  <ol id="results"></ol>
+</main>
+<main id="quality-view" class="page" hidden>
+  <h1>Does search find the right products?</h1>
+  <p>Mark results as right or wrong on the Search page. The report scores your labels in three ways: plain keywords, the rules (filters, spelling, thesaurus), and the full search with meaning.</p>
+  <div class="row"><button id="measure" type="button" class="main">Make a new report</button><span id="report-info" class="soft"></span></div>
+  <p id="report-notice" class="note" hidden></p>
+  <div id="summary" class="scroll"></div>
+  <h3>Searches to look at</h3>
+  <p class="soft">Searches with no results come first: they show what customers cannot find.</p>
+  <div id="searches" class="scroll"></div>
+  <h3>Labelled searches</h3>
+  <div id="rows" class="scroll"></div>
+</main>
+<main id="catalog-view" class="page" hidden>
+  <h1>Catalog</h1>
+  <p id="catalog-info"></p>
+  <p id="catalog-error" class="note" hidden></p>
+  <form id="upload" class="stack">
+    <label>Replace with a CSV file <input id="file" type="file" accept=".csv,text/csv" required></label>
+    <button class="main">Replace catalog</button>
+  </form>
+  <p class="soft">Needs the columns id and title. Useful extras: description, category, brand, color, price, rating (0 to 5), stock and tags. Labels stay when a product keeps its id.</p>
+  <div class="row"><button id="sample" type="button">Load invented products</button><button id="embed" type="button" hidden>Prepare search by meaning again</button><button id="remove" type="button" hidden>Delete catalog</button></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+.field{display:flex;gap:8px;margin-top:14px}.field input{flex:1;min-width:0;font-size:1.08rem;padding:11px 14px}
+form .check{display:flex;gap:9px;align-items:baseline;margin:12px 0;color:var(--soft);font-size:.9rem}form .check input{width:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.chips button{padding:4px 11px;border-radius:15px;background:#eef3f6}
+#results{list-style:none;margin:0;padding:0}
+#results li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 22px;padding:16px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#results h2{font-size:1.08rem}#results p{margin:0}
+.price{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.judge{display:flex;gap:6px;align-self:end}.judge button{padding:3px 10px;font-size:.87rem}.judge button[aria-pressed=true]{background:var(--act);color:#fff}
+td.num,th.num{text-align:right}
+@media(max-width:560px){#results li{grid-template-columns:minmax(0,1fr)}.price{text-align:left}}
